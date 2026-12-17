@@ -33,7 +33,7 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
       <div className="relative w-full max-w-4xl aspect-[16/10] max-h-[88vh] rounded-3xl overflow-hidden border-3 border-pink-400/80 shadow-[0_0_50px_rgba(255,105,180,0.5)] flex flex-col justify-between items-center bg-gradient-to-b from-[#1c0840] via-[#2d0b54] to-[#120325]">
         {/* Authentic Background Image Art from Image 4 */}
         <img
-          src="/assets/aistudio/__4_ec7c36d2.png"
+          src={`${import.meta.env.BASE_URL}assets/aistudio/__4_ec7c36d2.png`}
           alt="打歌舞台大亂鬥 開始畫面"
           className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
         />
