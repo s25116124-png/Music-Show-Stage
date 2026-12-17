@@ -17,9 +17,9 @@ interface CharacterSpriteProps {
 }
 
 export const CHARACTER_IMAGES: Record<CharacterId, string> = {
-  STAR: '/assets/aistudio/__1_743100ac.png',
-  MARU: '/assets/aistudio/__2_02acf423.png',
-  ICE: '/assets/aistudio/__3_b727fcd0.png',
+  STAR: `${import.meta.env.BASE_URL}assets/aistudio/__1_743100ac.png`,
+  MARU: `${import.meta.env.BASE_URL}assets/aistudio/__2_02acf423.png`,
+  ICE: `${import.meta.env.BASE_URL}assets/aistudio/__3_b727fcd0.png`,
 };
 
 export const CharacterSprite: React.FC<CharacterSpriteProps> = ({
